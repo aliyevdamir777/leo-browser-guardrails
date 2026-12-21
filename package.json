@@ -1,0 +1,25 @@
+{
+  "name": "leo-browser-guardrails",
+  "version": "1.0.0",
+  "description": "Zero-dependency client-side AI guardrails: PII vault redaction, prompt injection shield, and LLM quote verification for Browser & Web Workers.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "ai-guardrails",
+    "pii-redaction",
+    "prompt-injection",
+    "llm-security",
+    "zero-knowledge",
+    "web-worker",
+    "hallucination-detection"
+  ],
+  "author": "aliyevdamir777",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  }
+}
